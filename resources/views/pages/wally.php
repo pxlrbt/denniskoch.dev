@@ -15,7 +15,7 @@
                 "description": "Gallery wall planner and layout generator that works on a photo of your own wall.",
                 "applicationCategory": "DesignApplication",
                 "operatingSystem": "Any (web browser)",
-                "browserRequirements": "Requires a modern desktop browser",
+                "browserRequirements": "Requires a modern browser",
                 "image": "https://denniskoch.dev/assets/images/wally.webp",
                 "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
                 "author": { "@type": "Person", "name": "Dennis Koch", "url": "https://denniskoch.dev" }
@@ -33,7 +33,8 @@
 
                 <p>
                     Wally is a free gallery wall layout generator. Take a photo of your wall, add the pictures you want to hang
-                    and browse layouts that fit the free space. Every layout shows how big the group is and how high to hang it.
+                    and browse layouts that fit the free space. Every layout shows how big the group is and how high to hang it,
+                    and the hanging plan tells you where each nail goes.
                 </p>
 
                 <p>No sign-up. Your photos never leave your browser.</p>
@@ -42,7 +43,7 @@
             </div>
 
             <div class="project-hero__media">
-                <img src="/assets/images/wally.webp" width="1600" height="1000" alt="Wally showing six framed pictures arranged on a photo of a living room wall, with the group size and the distance to the floor in cm">
+                <img src="/assets/images/wally.webp" width="1600" height="1000" alt="Wally showing six framed pictures drawn in perspective on a photo of a bedroom wall, with the group size and the distance to the floor in cm">
             </div>
         </section>
 
@@ -50,11 +51,11 @@
             <h2>How to plan a gallery wall with Wally</h2>
 
             <ol>
-                <li><strong>Add a photo of your wall.</strong> Take it straight on. Furniture in front of the wall is fine, you can mark it so pictures don't end up behind the sofa.</li>
+                <li><strong>Add a photo of your wall.</strong> Straight on works best, but a wall photographed at an angle works too: Wally draws the pictures in perspective. Furniture in front of the wall is fine, you can mark it so pictures don't end up behind the sofa, and pictures that already hang can stay where they are.</li>
                 <li><strong>Set the scale.</strong> Mark the corners of the wall, a door or anything else you have measured and enter its size in cm.</li>
                 <li><strong>Add your pictures.</strong> Drop in the image files and choose a frame size, orientation and mat for each one.</li>
-                <li><strong>Browse the layouts.</strong> Wally arranges your pictures as a salon hanging, in columns, in one or two rows or as a loose natural gallery. Use the arrow keys to flip through them and bookmark the ones you like.</li>
-                <li><strong>Hang them.</strong> Every layout shows the width and height of the whole group and its distance to the floor.</li>
+                <li><strong>Browse the layouts.</strong> Wally arranges your pictures as a salon hanging, in columns, in one or two rows or as a loose natural gallery. Use the arrow keys to flip through them, press P to bookmark the ones you like and drag single frames to fine-tune them.</li>
+                <li><strong>Hang them.</strong> The hanging plan numbers every nail and tells you how far it sits from a center line and how high above the floor. Print it and take it to the wall, or share the layout as an image.</li>
             </ol>
         </section>
 
@@ -74,12 +75,12 @@
 
             <h3>Are my photos uploaded?</h3>
             <p>
-                No. Wally runs entirely in your browser and stores your walls and pictures there. Use “Export backup” to save them as a zip file
+                No. Wally runs entirely in your browser and stores your walls and pictures there. Use “Manage your data” to save them as a zip file
                 or move them to another computer.
             </p>
 
             <h3>Does it work on my phone?</h3>
-            <p>Wally is built for a desktop or laptop screen, where you can drag pictures around comfortably.</p>
+            <p>Yes. On a phone the pictures open from the menu, and you can take the wall photo with the camera. Dragging frames around is more comfortable on a bigger screen. Wally can also be installed as an app and works offline.</p>
 
             <p><a href="/apps/wally/" class="button">Open the planner</a></p>
         </section>

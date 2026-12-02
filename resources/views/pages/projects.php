@@ -59,7 +59,7 @@
                 <h2>Wally</h2>
 
                 <p class="text-wrap">
-                    A gallery wall planner that works on a photo of your own wall. Add your pictures and browse layouts that fit, with hanging heights in cm.
+                    A gallery wall planner that works on a photo of your own wall. Add your pictures, browse layouts that fit and get a hanging plan with every nail position.
                 </p>
 
                 <a href="/wally/" class="button">Plan a gallery wall</a>
