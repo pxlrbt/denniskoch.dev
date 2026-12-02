@@ -20,6 +20,11 @@ if (($index = stripos($path, '.php')) !== false) {
     exit;
 }
 
+if ($path === '/sitemap.xml') {
+    include VIEW_PATH . 'sitemap.php';
+    exit;
+}
+
 // Trailing Slash Redirect
 if (! str_ends_with($path, '/')) {
     header('Location: ' . $path . '/' . $query);
@@ -36,6 +41,7 @@ match (true) {
     $uri === '/privacy/' => include VIEW_PATH . 'privacy.php',
     $uri === '/feed/' => include VIEW_PATH . 'atom.php',
     $uri === '/uses/' => include VIEW_PATH . 'uses.php',
+    $uri === '/wally/' => include VIEW_PATH . 'wally.php',
     $uri === '/articles/' => include VIEW_PATH . 'articles.php',
     str_starts_with($uri, '/articles/') => include VIEW_PATH . 'article.php',
 

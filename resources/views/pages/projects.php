@@ -54,6 +54,22 @@
             </div>
         </section>
 
+        <section id="wally" class="section project-hero">
+            <div class="project-hero__content text-wrap">
+                <h2>Wally</h2>
+
+                <p class="text-wrap">
+                    A gallery wall planner that works on a photo of your own wall. Add your pictures and browse layouts that fit, with hanging heights in cm.
+                </p>
+
+                <a href="/wally/" class="button">Plan a gallery wall</a>
+            </div>
+
+            <div class="project-hero__media">
+                <img src="/assets/images/wally.webp" width="1600" height="1000" alt="Wally gallery wall planner" loading="lazy">
+            </div>
+        </section>
+
         <!-- Packages Section -->
         <section class="section" id="packages">
             <h2>Filament & Laravel Packages</h2>

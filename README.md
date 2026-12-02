@@ -6,6 +6,17 @@ This is my personal playground and runs on a simple, plain PHP implementation.
 
 The site is auto-deployed on push through Ploi.io deployment.
 
+### Wally
+
+The Ploi deploy script clones the [Wally](https://git.pxlrbt.de/dkoch/wally) editor into `public/wally/app/` (gitignored). Push to Wally's `main` and redeploy this site to update it.
+
+For local development, link your checkout:
+
+```sh
+mkdir -p public/wally
+ln -s ~/wally public/wally/app
+```
+
 ## Get started
 
 ### Install dependencies
