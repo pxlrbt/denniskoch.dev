@@ -11,6 +11,7 @@
     <meta name="keywords" content="<?php echo $keywords ?? 'Dennis Koch, Laravel, Filament, PHP, open source, Filament plugins, articles'; ?>">
     <link rel="canonical" href="https://denniskoch.dev<?= htmlspecialchars($uri); ?>">
 
+    <meta property="og:site_name" content="denniskoch.dev">
     <meta property="og:image" content="<?= $ogImage ?? '/assets/images/og.webp'; ?>">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
