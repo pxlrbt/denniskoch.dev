@@ -8,7 +8,7 @@ The site is auto-deployed on push through Ploi.io deployment.
 
 ### Wally
 
-The Ploi deploy script clones the [Wally](https://git.pxlrbt.de/dkoch/wally) editor into `public/apps/wally/` (gitignored). Push to Wally's `main` and redeploy this site to update it.
+The Ploi deploy script clones the [Wally](https://git.pxlrbt.de/dkoch/wally) editor into `public/apps/wally/` (gitignored). A push to Wally's `main` redeploys this site through Wally's `deploy-ploi.yml` workflow.
 
 For local development, link your checkout:
 
