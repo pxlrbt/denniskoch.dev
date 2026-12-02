@@ -38,7 +38,7 @@
 
                 <p>No sign-up. Your photos never leave your browser.</p>
 
-                <a href="/wally/app/" class="button">Open the planner</a>
+                <a href="/apps/wally/" class="button">Open the planner</a>
             </div>
 
             <div class="project-hero__media">
@@ -81,7 +81,7 @@
             <h3>Does it work on my phone?</h3>
             <p>Wally is built for a desktop or laptop screen, where you can drag pictures around comfortably.</p>
 
-            <p><a href="/wally/app/" class="button">Open the planner</a></p>
+            <p><a href="/apps/wally/" class="button">Open the planner</a></p>
         </section>
     </div>
 

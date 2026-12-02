@@ -6,4 +6,4 @@ npm-debug.log
 /.babelrc
 assets/main.css
 assets/main.js
-/wally/app
+/apps/wally
